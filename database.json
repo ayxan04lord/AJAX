@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "title": "JavaScript Əsasları",
+      "views": "1240"
+    },
+    {
+      "id": "2",
+      "title": "AJAX ilə Dinamik Səhifələr",
+      "views": "875"
+    },
+    {
+      "id": "3",
+      "title": "REST API Nədir?",
+      "views": "532"
+    },
+    {
+      "id": "ksG8IZxO6Ps",
+      "title": "dddd",
+      "views": "44"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
